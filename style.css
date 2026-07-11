@@ -4,9 +4,17 @@ body {
     background-color: #f0f2f5;
 }
 
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
 #tasklist {
-    list-style-type: none;
-    padding: 0;
+   flex-grow: 1;
+   padding: 10px;
+   border: 1px solid #ddd;
+   border-radius: 5px;
 }
 
 li {
@@ -18,10 +26,21 @@ li {
     width: 300px;
 }
 
+#tasklist li {
+    background-color: #f9f9f9;
+    border: 1px solid #eee;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 7px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
 .container {
     max-width: 400px;
     margin: 50px auto;
-    background: lightblue;
+    background: white;
     padding: 20px;
     border-radius: 10px;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);

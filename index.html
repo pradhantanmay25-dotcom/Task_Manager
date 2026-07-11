@@ -6,10 +6,15 @@
 </head>
 <body>
     <div class="container">
-    <h1>Task Manager</h1>
-    <input type="text" id="taskInput" placeholder="Enter a Work">
-    <button onclick="addTask()">Add Task</button>
-    <ul id="taskList"></ul>
+        <h1>Task Manager</h1>
+
+        <div class="task-input">
+        <div class="input-group">
+            <input type="text" id="taskInput" placeholder="Enter a task">
+            <button onclick="addTask()">Add Task</button>
+        </div>
+
+        <ul id="taskList"></ul>
     </div>
 
     <script>
