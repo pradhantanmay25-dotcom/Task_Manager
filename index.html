@@ -29,6 +29,7 @@
             if(input.value==="") {
                 alert("Please enter a task.");
                 return;
+                saveTasks();
             }
 
             //create a new list item
@@ -40,6 +41,7 @@
             deleteButton.textContent = 'Delete';
             deleteButton.onclick = function() {
                 list.removeChild(li);
+                saveTasks();
             };
 
             //append the delete button to the list item
@@ -50,7 +52,19 @@
 
             //clear the input box
             input.value = '';
+
         }
+
+        function saveTasks() {
+            let list = document.getElementById('taskList');
+            localStorage.setItem('myTasks', list.innerHTML);
+        }
+
+        function loadTasks() {
+            let list = document.getElementById('taskList');
+            list.innerHTML = localStorage.getItem('myTasks') || '';
+        }
+        loadTasks();
     </script>
 </body>
 </html>
