@@ -30,17 +30,20 @@
                 alert("Please enter a task.");
                 return;
             }
-            
+
             //create a new list item
             let li = document.createElement('li');
             li.textContent = input.value;
 
             //create a delete button
             let deleteButton = document.createElement('button');
-            deleteButton.textContent = 'Done';
+            deleteButton.textContent = 'Delete';
             deleteButton.onclick = function() {
                 list.removeChild(li);
             };
+
+            //append the delete button to the list item
+            li.appendChild(deleteButton);
 
             //append the new list item to the list
             list.appendChild(li);
